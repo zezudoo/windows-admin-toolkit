@@ -1,0 +1,14 @@
+# Local inventory and secrets
+servers.txt
+*.cred.xml
+*.clixml
+
+# Generated output
+logs/
+*.csv
+*.xlsx
+*.log
+
+# Local PowerShell files
+*.ps1xml
+

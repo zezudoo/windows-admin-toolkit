@@ -1,0 +1,5 @@
+# One server per line.
+# Copy this file to servers.txt and replace the examples below.
+server01
+server02
+
